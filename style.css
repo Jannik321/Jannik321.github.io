@@ -3,31 +3,21 @@
   --muted:#695941;
   --accent:#963e1f;
   --line:#dfcca6;
-  --ochre:#e8c686;
   --paper:#fff8e8;
   --space:clamp(38px,6vw,66px);
-  background:#f3e4c5;
   color:var(--ink);
   font:17px/1.9 system-ui,sans-serif
 }
 body{margin:0;display:flex;flex-direction:column;min-height:100svh}
 header,footer{padding-inline:max(6%, (100% - 700px)/2)}
-header{background:var(--ochre)}
 main{
   width:min(700px,88%);
   margin:0 auto;
   padding-inline:min(6%,64px);
   background:var(--paper)
 }
-.intro{
-  margin-top:calc(-1 * var(--space));
-  padding:var(--space) 0;
-  background:var(--ochre);
-  box-shadow:0 0 0 100vmax var(--ochre);
-  clip-path:inset(0 -100vmax)
-}
+.intro{padding-bottom:clamp(12px,3vw,32px)}
 .intro p{margin-bottom:0;color:#51412c}
-footer{background:#e4c996}
 ::selection{background:#f1c587;color:#302416}
 header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between}
 header{padding-block:26px}
@@ -50,5 +40,5 @@ article{margin-bottom:54px}
 article h1{margin:10px 0 40px}
 article img{max-width:100%;height:auto}
 pre{overflow:auto;padding:16px;background:#f2e6ca}
-footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px}
+footer{padding-block:24px;font-size:14px}
 article mark{background:#fff67a;color:inherit;padding:.04em 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}article h3{line-height:1.5;margin-top:2em}article a{overflow-wrap:anywhere}
