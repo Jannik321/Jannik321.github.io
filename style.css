@@ -22,3 +22,4 @@ article h1{margin:10px 0 40px}
 article img{max-width:100%;height:auto}
 pre{overflow:auto;padding:16px;background:#efeee8}
 footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px}
+article mark{background:#fff67a;color:inherit;padding:.04em 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}article h3{line-height:1.5;margin-top:2em}article a{overflow-wrap:anywhere}
