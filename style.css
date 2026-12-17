@@ -1,17 +1,46 @@
-:root{--ink:#262b29;--muted:#646963;--accent:#b54828;--line:#deded6;background:#faf9f5;color:var(--ink);font:17px/1.9 system-ui,sans-serif}
-body{width:min(700px,88%);margin:auto;display:flex;flex-direction:column;min-height:100svh}
+:root{
+  --ink:#362c20;
+  --muted:#695941;
+  --accent:#963e1f;
+  --line:#dfcca6;
+  --ochre:#e8c686;
+  --paper:#fff8e8;
+  --space:clamp(38px,6vw,66px);
+  background:#f3e4c5;
+  color:var(--ink);
+  font:17px/1.9 system-ui,sans-serif
+}
+body{margin:0;display:flex;flex-direction:column;min-height:100svh}
+header,footer{padding-inline:max(6%, (100% - 700px)/2)}
+header{background:var(--ochre)}
+main{
+  width:min(700px,88%);
+  margin:0 auto;
+  padding-inline:min(6%,64px);
+  background:var(--paper)
+}
+.intro{
+  margin-top:calc(-1 * var(--space));
+  padding:var(--space) 0;
+  background:var(--ochre);
+  box-shadow:0 0 0 100vmax var(--ochre);
+  clip-path:inset(0 -100vmax)
+}
+.intro p{margin-bottom:0;color:#51412c}
+footer{background:#e4c996}
+::selection{background:#f1c587;color:#302416}
 header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between}
-header{padding:34px 0}
+header{padding-block:26px}
 nav{gap:28px;font-size:15px}
 a{color:var(--accent);text-underline-offset:5px}
 header a,footer a,.row,.back{color:inherit;text-decoration:none}
 .brand{font:bold 30px Georgia;letter-spacing:-1px}
 .brand span,h1 span,a:hover,[aria-current],.back{color:var(--accent)}
-main{flex:1;padding:clamp(42px,8vw,90px) 0 120px;overflow-wrap:anywhere}
+main{flex:1;padding-block:var(--space) 90px;overflow-wrap:anywhere}
 h1,h2,strong{font-family:Georgia,"Songti SC","Noto Serif CJK SC",STSong,serif}
 h1{font-size:clamp(30px,6vw,42px);line-height:1.4;margin:0 0 22px}
-.intro{margin-bottom:68px}
-.intro p,footer,time{color:var(--muted)}
+
+footer,time{color:var(--muted)}
 h2{font-size:24px;margin:36px 0 8px}
 .row{border-top:1px solid var(--line);gap:24px;padding:19px 0}
 .row strong{flex:1;font-size:20px}
@@ -20,6 +49,6 @@ time{font:14px monospace}
 article{margin-bottom:54px}
 article h1{margin:10px 0 40px}
 article img{max-width:100%;height:auto}
-pre{overflow:auto;padding:16px;background:#efeee8}
-footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px}
+pre{overflow:auto;padding:16px;background:#f2e6ca}
+footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px}
 article mark{background:#fff67a;color:inherit;padding:.04em 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}article h3{line-height:1.5;margin-top:2em}article a{overflow-wrap:anywhere}
