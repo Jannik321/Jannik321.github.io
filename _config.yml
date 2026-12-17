@@ -1,0 +1,12 @@
+title: Kevin 的博客
+url: https://jannik321.github.io
+timezone: Asia/Shanghai
+permalink: /posts/:title/
+plugins:
+  - jekyll-feed
+defaults:
+  - scope:
+      type: posts
+      path: ""
+    values:
+      layout: post
