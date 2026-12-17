@@ -39,7 +39,7 @@ date: 2026-12-17 20:07:00 +0800
 
 - 科研品味的培养方法：<mark><strong>长期观察哪些想法在后续得以发展，哪些则被人们遗忘</strong></mark>
 
-他做了补充：You'll see which ones serve as building blocks for new ideas and results, and which ones are ignored because they are too compicated or too fragile, or because the incremental is too small
+  他做了补充：You'll see which ones serve as building blocks for new ideas and results, and which ones are ignored because they are too compicated or too fragile, or because the incremental is too small
 
 这一句话可以看出他的观点：
 
@@ -57,13 +57,13 @@ date: 2026-12-17 20:07:00 +0800
 
 4. 花时间思考哪些工作是有用且富有成效的(fruitful)，并思考：
 
-  - When is theory useful?
+    - When is theory useful?
 
-  - When are empirical results <strong>transferable?</strong>
+    - When are empirical results <strong>transferable?</strong>
 
-  - What causes some ideas to get wide uptake, whereas others are forgotten?
+    - What causes some ideas to get wide uptake, whereas others are forgotten?
 
-  - What are the <strong>trends</strong> in your field? <strong>Which lines of work will make the other ones obsolete?</strong>
+    - What are the <strong>trends</strong> in your field? <strong>Which lines of work will make the other ones obsolete?</strong>
 
 他补充道：前三者是和他人一起完成的，但第四点则是我们独自完成(do alone)的。那些最有影响力的工作为什么往往集中爆发于在很少数的研究团队和机构，不是因为他们更聪明，而是因为他们具备<strong>更高密度的专业知识和视角(higher density of expertise and perspective)</strong>。(这应该是在论证为什么前三点要和别人一起讨论，后面则是一些鼓励话语，没有解释为什么第四点是需要我们独自完成的)
 
@@ -81,13 +81,13 @@ date: 2026-12-17 20:07:00 +0800
 
 - <em><strong>Case Study of Goal-Driven Research: My Work During Graduate School</strong></em>
 
-作者讲解了自己读PhD期间的工作，包括自己前期和后期的目标，自己的入手点，以及后续如何转变。作者将其单独分了一部分，但显然是为了解释上面 Goal-Driven 使用的。即便如此，值得一读。
+  作者讲解了自己读PhD期间的工作，包括自己前期和后期的目标，自己的入手点，以及后续如何转变。作者将其单独分了一部分，但显然是为了解释上面 Goal-Driven 使用的。即便如此，值得一读。
 
 - <em><strong>Godal Driven Research: Restrict Yourself to General Solutions</strong></em>
 
-作者认为，目标驱动的一个陷阱是，对<strong>目标理解的过于字面化</strong>。这里解释的比较抽象，作者说，你应该把搜索范围限定在<strong>看起来更通用、可应用于其他问题的解决方案中</strong>。(You should constrain your search to solutions that seem general and can be applied to other problems.)
+  作者认为，目标驱动的一个陷阱是，对<strong>目标理解的过于字面化</strong>。这里解释的比较抽象，作者说，你应该把搜索范围限定在<strong>看起来更通用、可应用于其他问题的解决方案中</strong>。(You should constrain your search to solutions that seem general and can be applied to other problems.)
 
-然后补充了一个例子，我的理解是，作者的意思是想要说，目标不是一个极其具体的能力，而是要定到一个尽可能可以迁移到其他领域的能力层面。和我自己的理解比较接近的则是，我不喜欢那些针对某个特定问题过度复杂化的设计，似乎是解决了模型在某一方面的能力缺失，但实际上只是单纯的在为了提分而已。
+  然后补充了一个例子，我的理解是，作者的意思是想要说，目标不是一个极其具体的能力，而是要定到一个尽可能可以迁移到其他领域的能力层面。和我自己的理解比较接近的则是，我不喜欢那些针对某个特定问题过度复杂化的设计，似乎是解决了模型在某一方面的能力缺失，但实际上只是单纯的在为了提分而已。
 
 ### 3. Aim Hight, and Climb Incrementally Towards High Goals
 
@@ -139,30 +139,30 @@ date: 2026-12-17 20:07:00 +0800
 
 ## 我认为有价值的几个点
 
-**1. 科研品味可以通过观察其他工作后续的命运来培养**
+1. **科研品味可以通过观察其他工作后续的命运来培养**
 
-仔细考虑这一点，的确是一个我不曾想过的观点。我们生成某个工作经典或者某个工作好，就如我所说，我知道那些工作好，却不能确定自己是否真的体会到了他们好在哪儿。实际上，我能够体会到方法层面的美感，但美感永远只会是加分项，而不可能是别人延续他们工作的理由。
+    仔细考虑这一点，的确是一个我不曾想过的观点。我们生成某个工作经典或者某个工作好，就如我所说，我知道那些工作好，却不能确定自己是否真的体会到了他们好在哪儿。实际上，我能够体会到方法层面的美感，但美感永远只会是加分项，而不可能是别人延续他们工作的理由。
 
-**2. 目标驱动的含义是，要考虑从一个具体的新能力出发，而不只是改进已有方法**
+2. **目标驱动的含义是，要考虑从一个具体的新能力出发，而不只是改进已有方法**
 
-要试着提出现有文献没能提出的问题和目标，这个目标是可以很具体某个任务，但方法要能够迁移。这让我想到了transformer，仔细一想似乎的确体会有所不同
+    要试着提出现有文献没能提出的问题和目标，这个目标是可以很具体某个任务，但方法要能够迁移。这让我想到了transformer，仔细一想似乎的确体会有所不同
 
-**3. 选题的时候要看潜在收益，但实现的时候采用多个设计并没有什么问题**
+3. **选题的时候要看潜在收益，但实现的时候采用多个设计并没有什么问题**
 
-这则某种意义上意味着我需要改变自己对于某些复杂、不那么美的设计的排斥。这一点，我仍然需要多做考虑，目前体会并不深刻。
+    这则某种意义上意味着我需要改变自己对于某些复杂、不那么美的设计的排斥。这一点，我仍然需要多做考虑，目前体会并不深刻。
 
-**4. 做固定的记录、回顾**
+4. **做固定的记录、回顾**
 
-我也考虑过这一点，这个文章则是提供了更加形式化的记录方式。值得我照搬下来试一试
+    我也考虑过这一点，这个文章则是提供了更加形式化的记录方式。值得我照搬下来试一试
 
-**5. 不要频繁切换想法**
+5. **不要频繁切换想法**
 
-这一点我有所体会。很多时候，往往我们会轻易的转向一个更容易有反馈，有产出的方向，但这与最初的科研品味的概念其实是相悖的。或者说，我们将会从事前设计目标，变成事后解释。不过，这个建议很有道理，功利层面是否真的更高效则未必。
+    这一点我有所体会。很多时候，往往我们会轻易的转向一个更容易有反馈，有产出的方向，但这与最初的科研品味的概念其实是相悖的。或者说，我们将会从事前设计目标，变成事后解释。不过，这个建议很有道理，功利层面是否真的更高效则未必。
 
-**6. 去看教科书、一些研究人员的博士论文，以及批判性的看待一些不那么突出的论文**
+6. **去看教科书、一些研究人员的博士论文，以及批判性的看待一些不那么突出的论文**
 
-教科书我依然保持怀疑，至少在我当下的目标仍然明确的情况下，我没有理由进行广泛的学习。或许未来会有需求，但大多数时候我自己都有明确的要学习的目标。
+    教科书我依然保持怀疑，至少在我当下的目标仍然明确的情况下，我没有理由进行广泛的学习。或许未来会有需求，但大多数时候我自己都有明确的要学习的目标。
 
-博士论文是一个有趣的视角，我不曾考虑到这一点，但的确有道理，除了博士论文和一些综述性文章，很少有工作会系统性的去解读一个领域。
+    博士论文是一个有趣的视角，我不曾考虑到这一点，但的确有道理，除了博士论文和一些综述性文章，很少有工作会系统性的去解读一个领域。
 
-一些新论文，之前刚入学的时候，老师并不希望我仅仅是阅读那些新工作。或者说，其实这是一个表达误区。我认为老师害怕的是我陷入把阅读当产出的自我欺骗中，这对于一个新人的确是一个很容易犯的错误。我认为自己依然需要广泛阅读，但和老师沟通的方式要做出改变，避免出现这样的误解。
+    一些新论文，之前刚入学的时候，老师并不希望我仅仅是阅读那些新工作。或者说，其实这是一个表达误区。我认为老师害怕的是我陷入把阅读当产出的自我欺骗中，这对于一个新人的确是一个很容易犯的错误。我认为自己依然需要广泛阅读，但和老师沟通的方式要做出改变，避免出现这样的误解。

@@ -42,3 +42,8 @@ article img{max-width:100%;height:auto}
 pre{overflow:auto;padding:16px;background:#f2e6ca}
 footer{padding-block:24px;font-size:14px}
 article mark{background:#fff67a;color:inherit;padding:.04em 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}article h3{line-height:1.5;margin-top:2em}article a{overflow-wrap:anywhere}
+article :is(ol,ul){padding-inline-start:1.55em}
+article li>p{margin-block:.55em}
+article li>ul{margin-block:.35em .8em;list-style:circle}
+article li>ul>li>p{margin-block:.2em}
+article strong{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;font-weight:700;color:#241b11}
