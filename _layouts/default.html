@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.title }}">
+</head>
+<body>
+<header><a class="brand" href="/">Kevin<span>.</span></a>
+<nav><a href="/"{% unless page.title %} aria-current="page"{% endunless %}>文章</a><a href="/about/"{% if page.url == '/about/' %} aria-current="page"{% endif %}>关于</a></nav></header>
+<main>{{ content }}</main>
+<footer><span>© {{ site.time | date: "%Y" }} Kevin</span><a href="/feed.xml">RSS 订阅 ↗</a></footer>
+</body></html>

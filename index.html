@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<section class="intro">
+<h1>学习笔记与随笔<span>。</span></h1>
+<p>你好，我是 Kevin。这里记录我学到的东西，也放一些平时的思考。</p>
+</section>
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in years %}
+<h2>{{ year.name }}</h2>
+{% for entry in year.items %}
+<a class="row" href="{{ entry.url }}"><time>{{ entry.date | date: "%m.%d" }}</time><strong>{{ entry.title | escape }}</strong><span>↗</span></a>
+{% endfor %}
+{% endfor %}
