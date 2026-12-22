@@ -47,3 +47,9 @@ article li>p{margin-block:.55em}
 article li>ul{margin-block:.35em .8em;list-style:circle}
 article li>ul>li>p{margin-block:.2em}
 article strong{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;font-weight:700;color:#241b11}
+.reading-table{overflow-x:auto;margin:1.2em 0 2.4em}
+.reading-table table{width:100%;min-width:32em;border-collapse:collapse;font-size:.93em;line-height:1.65}
+.reading-table :is(th,td){text-align:left;vertical-align:top;padding:.7em;border-bottom:1px solid var(--line)}
+.reading-table th{background:#f2e6ca}
+.reading-table td:first-child{width:21%;font-weight:600}
+.reading-table td:nth-child(2){width:36%}
